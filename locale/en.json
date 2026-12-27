@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto review for new sessions",
+    "description": "Selects DSH's Auto review permission mode by default for each new top-level user session. Resumed, forked, imported, side, and subagent sessions are left alone. Enable it in Plugins and new sessions start in Auto review; you can still switch modes later. If the official Auto review integration is unavailable or the switch fails, the plugin does not simulate it and logs a warning. Auto review is not a file sandbox and adds a model request for each reviewed tool call."
+  }
+}

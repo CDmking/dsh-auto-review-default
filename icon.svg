@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="ard-paper" x1="8" y1="6" x2="25" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BD0FF"/>
+      <stop offset="1" stop-color="#3568E8"/>
+    </linearGradient>
+    <linearGradient id="ard-stroke" x1="7" y1="6" x2="25" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78C4FF"/>
+      <stop offset="1" stop-color="#3568E8"/>
+    </linearGradient>
+    <linearGradient id="ard-badge" x1="21" y1="21" x2="31" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64B8FF"/>
+      <stop offset="1" stop-color="#2C5CE0"/>
+    </linearGradient>
+  </defs>
+  <path d="M9.25 5.75H19.75L26.75 12.75V27.5C26.75 29.019 25.519 30.25 24 30.25H9.25C7.731 30.25 6.5 29.019 6.5 27.5V8.5C6.5 6.981 7.731 5.75 9.25 5.75Z" fill="url(#ard-paper)" fill-opacity="0.14" stroke="url(#ard-stroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.75 5.75V12.75H26.75" stroke="url(#ard-stroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.5 12.9V19.1M12.4 16H18.6" stroke="#3C76F0" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="26.25" cy="26.25" r="6.25" fill="url(#ard-badge)"/>
+  <path d="M23.3 26.3L25.45 28.45L29.35 24.55" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
